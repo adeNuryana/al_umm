@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tokoku - Jual Online</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#0d6efd;
+      color:white;
+      padding:20px;
+    }
+
+    .top-header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:bold;
+    }
+
+    .search-box input{
+      padding:10px;
+      width:300px;
+      border:none;
+      border-radius:5px;
+    }
+
+    nav{
+      margin-top:15px;
+       display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      font-weight:bold;
+    }
+
+    .hero{
+      background:url('https://picsum.photos/1200/400') center/cover;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.2);
+      padding:30px;
+      border-radius:10px;
+    }
+
+    .hero h1{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      padding:12px 20px;
+      background:#ffc107;
+      margin: 10px 0;
+      color:black;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+    }
+
+    .section{
+      width:90%;
+      margin:50px auto;
+    }
+
+    .section-title{
+      margin-bottom:20px;
+      font-size:32px;
+      text-align:center;
+      color:#0d6efd;
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+      gap:20px;
+    }
+
+    .product-card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .product-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .product-info{
+      padding:15px;
+    }
+
+    .product-info h3{
+      margin-bottom:10px;
+    }
+
+    .price{
+      color:red;
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+
+    .rating{
+      color:orange;
+      margin-bottom:20px;
+    }
+
+    .categories{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+      gap:20px;
+    }
+
+    .category{
+      background:white;
+      padding:30px;
+      text-align:center;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .category h3{
+      margin-top:10px;
+    }
+
+    .about{
+      background:white;
+      padding:40px;
+      border-radius:10px;
+      line-height:1;
+      display: flex;
+      justify-items: center;
+      width: 100%;
+      height: 400px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+    .about img{
+      width: 100%;
+      height: 100%;
+    }
+    .about p{
+      margin-left:30px;
+      font-size:20px;
+      text-align:justify;
+    }
+    .informasi{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+    .contact{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:30px;
+    }
+
+    .contact form{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .contact input,
+    .contact textarea{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:30px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:35px;
+      }
+
+      .contact{
+        grid-template-columns:1fr;
+      }
+
+      .search-box input{
+        width:100%;
+        margin-top:10px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+
+    <div class="top-header">
+      <div class="logo">TOKOKU</div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Cari produk...">
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Produk</a></li>
+        <li><a href="#">Kategori</a></li>
+        <li><a href="#">Promo</a></li>
+        <li><a href="#">Tentang</a></li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+      <h1>Belanja Online Mudah & Murah</h1>
+      <p>Dapatkan produk terbaik dengan harga terbaik</p>
+
+      <a href="#" class="btn">Belanja Sekarang</a>
+    </div>
+
+  </section>
+
+    <section class="section">
+
+    <h2 class="section-title">Tentang Kami</h2>
+
+    <div class="about">
+
+      <img src="https://picsum.photos/500/1000" alt="Tentang Kami" style="margin-left:20px; border-radius:10px; object-fit:cover;">
+      <p>
+        TOKOKU adalah website jual beli online modern yang menyediakan
+        berbagai kebutuhan seperti elektronik, fashion, laptop,
+        gaming, dan aksesoris dengan harga terjangkau.
+        Kami melayani pengiriman ke seluruh Indonesia dengan sistem
+        pembayaran aman dan cepat.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- KATEGORI -->
+  <section class="section">
+
+    <h2 class="section-title">Kategori Produk</h2>
+
+    <div class="categories">
+
+      <div class="category">
+        <h1>📱</h1>
+        <h3>Elektronik</h3>
+      </div>
+
+      <div class="category">
+        <h1>👕</h1>
+        <h3>Fashion</h3>
+      </div>
+
+      <div class="category">
+        <h1>💻</h1>
+        <h3>Laptop</h3>
+      </div>
+
+      <div class="category">
+        <h1>🎧</h1>
+        <h3>Aksesoris</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUK -->
+  <section class="section">
+
+    <h2 class="section-title">Produk Terbaru</h2>
+
+    <div class="products">
+
+      <!-- PRODUK 1 -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/16144577/pexels-photo-16144577.jpeg">
+
+        <div class="product-info">
+          <h3>Smartphone Gaming</h3>
+
+          <div class="price">
+            Rp 3.500.000
+          </div>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐
+          </div>
+
+          <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+      <!-- PRODUK 2 -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/33125275/pexels-photo-33125275.jpeg">
+
+        <div class="product-info">
+          <h3>Laptop Editing</h3>
+
+          <div class="price">
+            Rp 8.000.000
+          </div>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐
+          </div>
+
+          <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+      <!-- PRODUK 3 -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/13792279/pexels-photo-13792279.jpeg">
+
+        <div class="product-info">
+          <h3>Headphone RGB</h3>
+
+          <div class="price">
+            Rp 500.000
+          </div>
+
+          <div class="rating">
+            ⭐⭐⭐⭐☆
+          </div>
+
+          <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+      <!-- PRODUK 4 -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/15693844/pexels-photo-15693844.jpeg">
+
+        <div class="product-info">
+          <h3>Sepatu Sneakers</h3>
+
+          <div class="price">
+            Rp 700.000
+          </div>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐
+          </div>
+
+          <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+      <!-- PRODUK 5 -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/16739804/pexels-photo-16739804.jpeg">
+
+        <div class="product-info">
+          <h3>Jam Tangan</h3>
+
+          <div class="price">
+            Rp 450.000
+          </div>
+
+          <div class="rating">
+            ⭐⭐⭐⭐☆
+          </div>
+
+          <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+      <!-- PRODUK 6 -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/6891485/pexels-photo-6891485.jpeg">
+
+        <div class="product-info">
+          <h3>Kamera DSLR</h3>
+
+          <div class="price">
+            Rp 12.000.000
+          </div>
+
+          <div class="rating">
+            ⭐⭐⭐⭐⭐
+          </div>
+
+          <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+    </div>
+
+
+
+
+  <!-- KONTAK -->
+  <section class="section">
+
+    <h2 class="section-title">Kontak Kami</h2>
+
+    <div class="contact">
+
+      <form>
+
+        <input type="text" placeholder="Nama Anda">
+
+        <input type="email" placeholder="Email Anda">
+
+        <textarea rows="6" placeholder="Pesan"></textarea>
+
+        <button class="btn">
+          Kirim Pesan
+        </button>
+
+      </form>
+
+      <div class="informasi">
+
+        <h3>Informasi Toko</h3>
+
+        <br>
+
+        <p>📍 Indonesia</p>
+
+        <p>📞 0812-3456-7890</p>
+
+        <p>✉️ tokoku@email.com</p>
+
+        <br>
+
+        <p>
+          Jam Operasional:
+          Senin - Sabtu
+          08:00 - 21:00
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <h2>TOKOKU</h2>
+
+
+    <br>
+
+    <p>
+      © 2026 All Rights Reserved
+    </p>
+
+  </footer>
+
+</body>
+</html>

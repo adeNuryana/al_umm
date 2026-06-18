@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIGER Adventure Store | Perlengkapan Outdoor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #e62129;
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --grey: #888;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); scroll-behavior: smooth; }
+
+        /* Navbar */
+        nav {
+            background: var(--dark);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { color: white; font-size: 24px; font-weight: 900; letter-spacing: 2px; }
+        .logo span { color: var(--primary); }
+        .nav-links a { color: white; text-decoration: none; margin-left: 20px; font-size: 14px; font-weight: bold; }
+
+        /* Hero */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=1200');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; color: white;
+        }
+        .hero h1 { font-size: 45px; margin-bottom: 10px; }
+
+        /* Katalog */
+        .container { padding: 50px 5%; max-width: 1200px; margin: auto; }
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 28px; text-transform: uppercase; }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+        .card img { width: 100%; height: 250px; object-fit: cover; }
+        .card-body { padding: 20px; }
+        .price { color: var(--primary); font-size: 20px; font-weight: bold; margin: 10px 0; }
+        .btn-detail {
+            width: 100%; padding: 10px; background: var(--dark);
+            color: white; border: none; cursor: pointer; font-weight: bold;
+        }
+
+        /* Testimonial Section */
+        .testimonials { background: #eee; padding: 60px 5%; }
+        .testi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .testi-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary);
+        }
+        .testi-card p { font-style: italic; color: #444; margin-bottom: 15px; }
+        .user-info { display: flex; align-items: center; gap: 10px; }
+        .user-info i { font-size: 30px; color: var(--grey); }
+        .user-info h4 { font-size: 16px; }
+
+        /* Footer */
+        footer { background: var(--dark); color: white; text-align: center; padding: 30px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">EIGER<span>.</span></div>
+        <div class="nav-links">
+            <a href="#">HOME</a>
+            <a href="#produk">PRODUK</a>
+            <a href="#testimoni">TESTIMONI</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ADVENTURE NEVER ENDS</h1>
+            <p>Dapatkan perlengkapan outdoor terbaik untuk perjalanan Anda.</p>
+        </div>
+    </section>
+
+    <div class="container" id="produk">
+        <h2 class="section-title">Katalog Produk</h2>
+        <div class="product-grid">
+            
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500" alt="Bag">
+                <div class="card-body">
+                    <h3>Eiger Kingfisher 20L</h3>
+                    <p class="price">Rp 549.000</p>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Tas harian tangguh dengan kompartemen laptop 14 inci.</p>
+                    <button class="btn-detail">BELI SEKARANG</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622260614153-03223fb72052?w=500" alt="Shoes">
+                <div class="card-body">
+                    <h3>Eiger Tiger Claw Mid</h3>
+                    <p class="price">Rp 1.150.000</p>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Sepatu hiking dengan grip maksimal untuk medan licin.</p>
+                    <button class="btn-detail">BELI SEKARANG</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUTExMVFhUXFxcWGBgXGBoaGhcYFRcXFxcXGBgYHyggGholHRcXITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGxAQGi0lICUtLS0tLS8tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0vLS0vLS0tLS0tLS0tLS0tNy0tLf/AABEIAKgBLAMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAEBQMGAAIHAQj/xABAEAABAwIEBAQDBgQFBAIDAAABAAIDBBEFEiExBkFRYSJxkaETgbEyQsHR4fAHFFJiIzNykvFzgqKyFcI0Q1P/xAAZAQADAQEBAAAAAAAAAAAAAAABAgMEAAX/xAApEQACAgEEAgEDBAMAAAAAAAAAAQIRAwQSITFBURMiMnEFUqGxYYGR/9oADAMBAAIRAxEAPwBDgdRmpieecs/2foU/ww2jKrmEsyU0Y5uzP/3uLh7WVhpP8o+f4LSjPRHTv1TKdlxcIHD6d0krY27uNhfQeZV8pcGgisHH4jgBe+gv2aPxupzyRj2WjilPoreFVn3HfJa4xRG2dt7jor9E2No0YweTQFsKgcrKL1K9FFpXfZzajrgR9kZhzshq6J8jjlaSSAPCNCfHffTmNl0mfBoZHZywB/8AWAL+4sfmEdQ4dFHq1vi/qd4nep28hYIfPJvhBeCKXLOfUmCTQhudrWB22bX0aNj80RNSOtZj7O6uFx6Kz8SYswAw5S5xtqQQBruDzPkkTnWC147atnl6iX1bUzaKPKNTy110v2CLpKjK6/Ln5JY03OqT8R4mGNIzEBtsxGlzyaD3UtVs+JqfT4/6HRwnkypQ79+l5bGmMVET5CXAPN9L6hoG3zXsM7T0XOW4yb3ujaHGe/uo6HSQ02JQXfn8mzVZpZJ34XX4LtPYmy3yDQJDS12bUm/dMW1O2q20ZLDjEF58MdEL/MrYS35gey6jicygfuy8FT5rwU+ba6jMFui443NUh5av93Xpt39UBO5FIRthAq166puP+UuydFt8M/spqEtm8zr8/dDyU7SNSfZezG37CAkm7rhSZ9NE0c/MpLjVYALDZFTvvv8Aiq/iJzO7IMMeWJauUuKXShOZo2pfOAs8kboSQNA+xT+mnu1VwptRS6XQixsi8mYu/wAKc8PR5Ym97u9dR7JFiHiIHUgeqtVG3K0cgB9OSpDuyOR/SkG09UWG4UtRjbnaNuAlVRLmNgtMipZmYS6pJ5rzPfmfWyityUzQmJtDGocBZo2aA0a8mgBNqcf4YHU9ETw/wfNUvvJ/hMG5dq49g387K/UOA09ObAZrAau/ftssc86SuPJ7UMDupcFUwPh2dzmyWLbG45H5k7fVMeIoaiIXYwv01MZvrzuHW9lcIpA4cu3QfIIHE6GZ4s2Zrf8AtOnlqszgpu5yNHyyxqoRKZR41OG3c0dCC4A/+RCPwrG7/aJHnt8iNCkPEv8ADmolOdkjJT0JLT8r6JRhnD+I0rvFTyOb/bZ3/qSmWlxvqRnlrs0e8fH8/wAHWqfEQbWKOjqguXU+MPYbFpb2dcW7ap1QcRBxAOhUZxyYvuXHvwacWXFn+x8+nwy+uY14s4AjoRdL6zh+N+rbsPbUehXlFI619kc2pTwyteRMmnjLtWVDGMPlgYXBufu3vpqNwFyjimsL35AbhpuT/U7mflsvoR8hKqPFnA0VSDJEGxzb3As1/wDqA59x7pnk+Sac+l/fsWGFYcclBcv+vRwtxIU0ElkwxTCZIHuZK0teOR59weY7oWCkPPmtiV9GKXHY0w+tI8vRPqSsvsVWmQlEwOcwhVogy0mbmvDN0QTH3tYpjS01+SJwTQVbrgEJjM66hbEGhQuegd0a1BQbmhSTPUEsgAuUyJs3a0DdD4hViNt0K6rBWSMEg1REFUmIk7od9QtK2EtKGJQOoLbU30/FL67TZbPFlpO64XM5diaUoKZyLqdEDIs8jdAgKKoX7j5ofLuvYTYpF2VfKGtGzPK3tr6fqQn75NLckowZlyT8vzTKTfsFePCMk+ZG8a2a6yhL1swI2I4WTtfc6Ilseiyjpb8k4jpbAaFGw7EdBx+ubA1pa/JrawaXEg87DU2VfHGLCSBIHEnfl+iEx93xrta8tOpvfU+fbsqNVYZZ2WVovydyKyS0Vrh0aV+r7ZU1a/k7JQ48wgWKMdirTubfPdfP0D5GTFsMrgA0nQ3Fx2OnJGt4zqo/DIGSDuLH129llngyx65N+PV4Z/4O+0+IDrdMY6sLimDcaAABzCzyOZWig4qjf9mRpPS+vopOU4fcqLx+PJ9kkzo0jI3izmtcOjgD9VBBgtM12ZsMYPUNAVapsb7ptS4oSmjmT4Flgp2PjGOihfToaLFgeSl/nA7ZO5RYqjJHoFlIHKFr1vdBMZgGOYBDVMyyNBI+y77zT2P4Kh4lwVJF9kB7eRH2vT8rrpl9VuWgqsMsodEMmGM+zijsOLTYj9PVeuw+661XYTHJ9tgPQ8x5Eaqv1fDRbrGcw6Hf15rXDUxffBinpJR5jyVWhw4i103iGUWC0lcWnKQQeh0KGqaoNFyfVX7M/XZPUzAblKJsajBygkn2CR4ri5cSAdEmbJcrhHK+i6CbNqCl9dmOqEoJkwfYhMhGKmOTLDp7m35JRVixW9FUWIRoRumHYrDqSkUrdVa5mZ2fkqriDS0rqOYM6RQvetJXoZ0ym2VjE8qm3S1zNUxMiEm0UpGmD4IWQk7L1zbHyRILmMvewPLqoIWZiB1Ov4pKKWOsPZlYOtr+qlzLXfQJjQYY53JXozWCwQElN6HDC4jRPcNwC29k/paFreQXDLkTUOEkbhNG4Y7knDIgBrYIWbHYWHKXC66xqRU8PjEksbM1g9wBPQHc+i6JPg1CYwz4bHDbxAOJsNbly5rhGFzVc/wqd5YyMgyTW0ZbUBt9C/ttzPezY7HJA68DQ4Dc6jz7fKyhq5yuonfpeKCg5TXPgb0nDFCCS2mhHk0a+alfw1Q3v/LQeZjafwXPm8fmF2SVjmnnbW3mBqmkfG0Mos2VodyBNvY6rz5TmlymexGONv6Wi3nh6ieLGCIjsxo+gQsn8O8PdtCGnq1zm/QpJQcQX00HzumsOPnqprUFHp0+UeN/h1ExwMc87B0zAj/yCex4cI22BugosbvzU4r7o7k+QbWuCN0b2nRTxuPNTx1zbat1QVTUgHmldIZWxi2pU7KhKGSXRDHJkwNDUSqVr0rEhU0cydMVxGLXL0tCDZMpGyplITaaVuHxyCz2h375HcKl8RcFPeD8CTT+h/4OH4hX1r1hF1SOSUftZOeKM/uR884vg9RCcskL297XB8nDT3QkMJafECD3X0W+EHcJTWcN00jg58TXZeVyAfMBXjqv3IyT0X7GcZpwUyp5dF1k8I0Urf8A8drO8ZLP/U2KRYj/AA1Gpp5iDybIAR/uaNPQrVHLEyT08l0c2xBmiVwglwDQSTsALk/IK0Y3gs1ObVA+G3fPu0/6SPtH+3dUnFuIQ28cILW7HXxP/wCo8cv7BoqPIoozrTym/RdqKRrABLLE1x0DS476aXtlvytdB8QUXO3yVAZjLj/mDOLWBubgDYC527Kx4bjoyBjj8SK2gv44yf6S7l/adOllOOW2Wnp6XAHMzdLp4uac1sLdHNeHMde1twRa7XN5HXy6EpZWu5fvsnklVkcbadMAzWU2UOGqgeF4DZQZtRlQ8l1jyTThjD/jVDY8waSHWJ6gXt52ulVPHfVNaGBwDntJDmjM0jkW6pY9hk+KOh0PDMUf2iXFO4IABZrQAq7wnxSJxklFpGj/AHAc1bo5m8leyKR5HATuvJ8Sii53PZLOIDM8ZIrgbm3O6p1RRTtOTI+57H6oBsbY9xY512s0HVVOWUkknUqwUXCcrtX2aPdPYeF4gLHdAJesNo4qeJsEDcsbNzzcebiebjvfv6KMfxQNuxli7mdw383fTzWYzi2XwRmztj/b+v081X3G413Qx4r5ZHU6rb9EBHNwhNU3kjZmBJu5xAuedi46pLiXAdUB/kO82lrvobrplFxgyGNsDw0WFhfS/wCvuj6bHo3O3B0WbPqNsqaN2k0UJY1JSb/2cQi4Vrb+GmmB7Aj0OiMhw7Fo9GxVB7FmYepXbTjLORHzUsWNNGht8tQsss0ZdpG+OnlHps41FW4vHq6kkcP+mf8A6lXXhjEqiVgMkLozzDgQRr0ICvAxON3RQ1FY06CyjLY+lRaO9d2xNJOQdETT4iLa7qKqDf8AhIZ2TZvC3w9SottMslaLM6qatmVXRJKWneftXTBlM5MpMDSQzinRTJkoia4bouOXkqJk2hgJR1WzJO6CDgt2u6FEAxZIpWyIBjivXTJrB2HfGUE0+wG5NvzQb57JlTvayPM4eK2pPLy7D3KbGnJk8klBB9PZrPdQOxWIG2dt/wDUPzVQx3Ghkc+aX4ULdNeZ3tYaud2GypsXGlDntkqHDbMWi2vPKHXA+SMtWt1Qi5e2ukYLOs4zhsFbA6GQZmO6GxBGzmkbHuFx7iP+HcUGZ1O0+AXcwku8OtntJN+RuL8leqWo+G1s1PIXxmxI6XFxcHUFF4k9slpBs6KQH1bfbzWrFkjPoDfBwb+XZcjKL9Nxpvre4TzgvCqWeXJNExxc27CCQcw1sbEA3F+o0Sesk8bzfXNpbQW53tz1KmwOsdFUxvJcAHtO39RFx12v9VZdivo6pLwvTNLGtp4iOmQWAG58kJX8GUMr7GLIf7HFoPyGnsrBISX5W5idM7raNa2+l+p6BCfGBeXk2aOaqQdHLOI+BZ45nCnjdJHoRctzNv8AdNyL9bjqlVJwjWOzNFO++gOazQPm4gH5LvJySASN1+6fw/H1QtcMpZbYkjyPL6IUmNdHJ4OBKoAXEY85G/gmZ4ZnjYbxEi2uUh3/AKkldDlga4WcN+aRVtPLEbscbIpIWRzSmpSAJWmzmGx6gjQ3CeU2PPIsT+SeV0DKprmghlQRo/QNlI2a+3Po7cdxoub1E72OcxzHB7SQ4WNwQbEFNaQm1y6O08O4zHKwA2bIBYgi17cwU1ey/IL57djk4PhDhbq0oum43qmffPqR7G6m5RssoTo7p/LHotv5XsuUUH8S5hbOCmrf4ik63aPPT6opgfHaGDbg3JvfU+aIcUuoqokWK0xDFg05QNRzWmjwlIHxuHOMpAsqhPHLEbxyOHa+nui66vqAS692rSOvEmh3UcihPho14ZZcT3RfAKOJKhu5BPoiKTjOVpu4E+R/BD1VJfZLZaWywz0kPR7GLXya7LjTcdt55h8vyTSm43idYZwD30+q5p8AqF7LLO9HDxZrjrZs7TBxA3Q3TeDHY3DUhcTwlji5rQ4i5A3+ZRdTWTQOsTccjtoorTT7izXkyqDSl2ztIxZnKy3GKtXH6PiBx6hMafG7/esklDLHwBZsbOpjEmkbj5LwVIK55DivPMjIcdtpdS3yKLb7L4Ki/NEx26qmU2ONJ3TKPEwfvIrKvJ22+ixPqraXWsc990pirGHmpDL0Kb5Dtg7c5unn9NVvWSZhlvpoD6X+p9lW6bFoxNG2UgNJO5sPsm1zyTukeJM2XUaPb3Fv0WiGS8Utq5owalVKjj/Hta+epc2zvhwksYOXh0e49yb/ACAVblkDS3ILWaPvX1B1NiARfp5Kw8UUghqJmvIzGYuaDceGQkgjlbxG9+iTxU7buzOJaSQSRfto7a+o9FbTqMcUUvRnLfwHjrv5trD9mRoY5uWwuBZjv/Hf+4rpVFoHtAuWnwjrcWsfkfZco/hlRNdVm4ccnjzcm5TsfMkei6bicjWxuuZAHv3jDnOAGtwGgn7vukjxqko+uRZdFUx7+HTZXufG/wCCXalpGdgP9uxb5apNB/DypZI0mWPKCCTZ2wOuhvr81eKDEIXCzalsttCCbOHm06gqTEKeTLnhqGstr47Fh877L0qRLew8yeB3M6gebnaaX7jVKnPaQGt1DdCep5lLnYzM+A3LGi+r4zcmws4R7tcd9Q4W5i9lJg1aNA1lo7facSXHuUyQjZYaL/IeehHspQbtaT1+oXsDw6N7Qb6FDQk/CJ3IFx5jW10BxfickpkDI3WLtL9AEcylcG5ZDn7kAH2QNPVfEMcobbt5py+dvMosCRTMcwzL449gfmCmOGPFTCX5Lyx2a8DQusNCL6E26+oW9dOXu8DPDfxE7W526lT8MU/wzJY6F1/YI3wLt5IIqKN5uBbkbixB6OBF2nz35XW02ARO0dGwju0JnitGZG5o3ZJB9l1vVrh95h5g+xsUPhuIkkRTs+FLbQXux9ucbuf+k6hC7DVCZ/B1ETf4AB7Ej2Gimm4fpNLxtGnQbJ3WQAapTKbm91yOZzmvxEsBymxSKnxZ97PN+6Z4tQAzNhhnjnLjYFuZoHd2cAAc7gnYoviDBKGCFrS+QVGXM3KCRMLENe4HSJrnAkWucoBOpSzyO+DLg00dj3IHhkDhZK66kym7ULQ1habH/lWCMtkaqJqaITjLBK/ArpKq+h3U00S0lwsm7mmxHLqvQXNFnCx+qFNcML2t3BkDoEHPGPdGfH3QE8u55BRytKJu0cJzypG0FTkeD+9VbhAyojt97kqDmubp1g2JujI6dFPH9Kpm/VS+SbkiZ+ESRvtlJ+i3fROA1CuVJM2VoKgqKMnT9VbajJvZRJ87fsuI/fRRjE5R94fMBWWuw3fRVyrpC0qM8S9FoZGTxYy4bgfI2R0PER55h7qvkLAVCWCD7RZZZLplygx0nW90cziN4CpFLNYpkSXNJb93xHT7oIUZaONWikdVJOmP6WpdVVMMWvieCf8AS3xO9gV0mDEGU0jQPsN0cN9HcgqPwdgtRHIajJHIwxnIc9iL2P2bG5O17jcprTTnM4yWJJIIvfzNwrYorHGiWbJvdlk4v4Rjrmh4cAbXZINRY/dcObVRoP4a1DZW53w5AbkgvJcB/ba3untHi09OT8B7XMO8cm3yI/T5pi/jJ+W7qaMEc/iC3oBdQ+GcL+KdfnmvwTGWDYFDTMc2IWzEukeefT5DYDl3uSa9WYyaioPwQ18UQLA120h0zlp6jQDrZyp/GXGM9QfgMeGD/wDZk0Avsy+5PXVB0M8OUNcHRjQNc1xGVw5Zh9CtGmwLG3Ju2+2JkfBecVwiCraHCPJI3bk6w5X3I6Kq2nhcfhzOc1uj2PAkDf8AUDuzvdRziqh/xIZzI3e/P52UMONyVMgDoIzL/wD0a8xmwOodYjX96rbaI0y5YSHkh5jAdbVxDQxt9SImAXPIZncuq9xCsDLtbub7deqAGKVzmlkdPBoNSx4e4XO5a3n3svcLwGeR2eZxv0sRbsAnQrGHDNY4TA38LtDr1Vtgba4SA00dOA5zgLaAJvg9S2dpIOoNj+a6QYemJMPdbNGSfA5zd9fCbD2snEIzjfsT+Cr2M1LYZpSTuQ71Av7ryg4vht4tCEoUOsdrmU0DnWGg0HU8lBwg9xpmSO3e3Of+/wAX4rnfGGPOqpBGy+S/qdgumUjPhwtYOTQB5AWXeA3yTSVuU9lXuJqSrla74EwEJtcZRnaRyDiL+ThqmhnvoT5G6gZUvjde9xzBXAsUYTxFVU7ctawuZoBN57Zx+KsYnif4m2sVDjUZqIS2MNsR4hz+V9wubvwyqgPw2PcGjl0vyHZEA24dwQU8Msk4DXFmZztHZGAXdE+O4c5oJjLw3fM1h5qo49jZqHgeL4TAWxtcbkA7uPIFx1sLAaAbKwccYuwufBCxrMxDqhwADnyNucjspLTlOpLbAu5AhUt0agl5Gcl9ppIxT0WIOjPZQB3VeOCNtcoDipLbItUGJwlhdmAPQ73QVTXtc0g78kgt0WocqPPJozx0UE7TD5XjYb+SX1ctzYbBb/EygnnsEK0LM3ulfo9XFH4sdLuX9GzAi4WoRoRtOdUyEY2wuudGe3RXOiq2ytuN+Y3sqWyJE09RlOhsVWLM8i5Pp2nT2SjEcJzA6KaixTMBqLj3TNk7Xb6Hv+ip2Ts53XYeWnUJc+MhdNrcNDgdFWMQwfKVKUCscnsq4Vz/AId0omkmYdf8F31A/FVmpoy1OuBcabSVOd48DmFh7XIIPlpb5qdFLTG+MU9ZSDLFI/4JJ8G4Gl7aagdgkox0tF3tI21ab79iursxOkqWaSN15OIHbQ7H1VH4+waKGnLwW3LmBouPF4tbfK5UnFMYTxcSR2vnPlY3Syu4gmlJDLNbY2vq7z6ApC9i0DyEVjSDQ2p4wRp8773787qWKpey40cDu13PyKVsquu42I0IU5qie56/mEwrQzixIMN43uiPNu49DyT7DsKqagZngsuLtLIwM3S9iDr11VWpmmQXDM1vQHqenVXDAcaqoGuY51g0bEAgEW091aD9kpqhphOESwSsfta4Pa49wi8a4xcy7Y3a9eQVVxXimoluHSWaeTQG3+e6r75yTomlP0LHGOKnEZJn3e9zj3KsfDtfLTPDiDkOjhfS34KuYJTaglWDFZMrQ29tLnyHJGPsWQp41xAT1jyy4aA1uvUAX+vskjpA3mhZJ82ZxP2iT6m61hgMhs0XSdsrVIbcLQ/FrIm/3XPk3xfgurV1WBpcADnzNuXkqrwJg7Yc0truta/n07I/EQTc/vnzVUmSb9Db+YY9uhFvf13UZdmBB37Kv0MuU+HQ89U3bUjQnRcCz2Koex3huEf/APKRO1ewZuaTVeNMJyNKST1Bvqfqus6ymPbfVRIeGrNtVPnU00xHCS7NZGKHZEBy8e1c0NGVcMjbqonx66bqZ0PMFDSusO5+inLg0YY7n3wRTPudNhoF7E1axj80TFElSLydmhapoFI2BasZqikTbHmHQ/EGW69qsOc3Ve4K+zgra6mDm6j27KyjaMzk0ykMu03BIKa0eLHZw+amr8LINx+ylUlOQupo60y0UmJtPO3mjnZXjX93VGBIRNPiT2bHTpujuBtHFbQhV6qw4g3Cdw4y0jxN17H8FFV1rPug+iDphi2ivvzN2JaexshZ3ucbuJJHU3TGdlzdCviUmi0ZATmId8aYFq0dHdCh7FpCmh105reVigOiA1jGnrHMIdsRztcEdHDmE0qsedK0AWb/AFa/at35/NKYK5p0kZmHUb+iPhwmGb/JlF/6XaO9DunSvonKk+QV7nHkiMPjHc6720F+qJZwy4HxXT3CcDsdb28+mtxffa3zTrG/Iksi8E1NTlpDQPFuB9EHxZV2aQNyA23dwufna6cNm+H/AI0n+ZlsG/0gbEqiY9iBlk1N7Ek9LnoB0TTaSJwVsDhuRbXvpsFb8BpGlgyAk6XABub6AeqQ4VSuedwG6FxdsAOZPonFdxPHTt+FTgPdtmeLj0O/zQjUeWPO5OkX7C6eX4RHwyHE6dAANFkwlaMpi63NtPrsuWUnE9UHBzZNemRlv9uWy6BhGP8AxmWkiY2W24aBmHWw2N/qmU7YkobULK6sLNDHd+p8N7DXTXY6ICXFbtvrp6+yfzsZGC5xJ6Aud+aTz1TXA2GUeZv/AMISAhLPUWA+1c7aLDjAGhdchCYtiebwt25m517C52SrOoOXouop9nkcY2O3LzWxjITzFMB1JiNwfunl5HmPNIXtew2IPkU/QlN9MxxXjZiN1HJLflZRGRLYyhfgJlnFtkM653XjWklFiG5/fZDtlYpRVIiij38h7ov4LmqUQWafMD01T+hpmys7jdMoiynQkpr381hZ4imb8NLTZeT0h3TKLJuSB6U2KveFSZ2Da472VFbHbdWPAakg2BTRJy7H01Pf93QcuGs1uB800y3QczH62+qYDQnqsHB20Smow5zdwfRWdk5Fw8/O3f3W5DXDlZcdRR3wEaheBytlXC3mq/W01jcJWhkweyjdEpQV7p2ShAZolCWpo6IW5IMsQaGTFsjNUPLEmZZqo5YwloomL6dwBsUf/wDG5hdmul7IKeFE4XiDo3b9vVcq8hlfaDaPFaqG2V7i3o7xD3VmoONri0kVj1adD+I90mOINt4gD8kJU1zeUYT3Xkl93gZ8TY3E8F0bMr3Wuc1727dNfZVaLvqVpLIXG50HIKJzjskcrKKNILmrzbKDp22/U91pR0jnn8VlHS5nAK1UcLGWCKV9gk1HhEdFRMiGZwuRstIa9/xc4Oo+nRaYjUg6C/1WlO2wuUW66ESvljfEMUdKbu0FrADkq7X1pPhG3Pv+ikrag7IARkmw1PQan0U5SsaMUiFxWqd0nDFVILiFwHV9mezrH2TCPgiW3ikjB6DMfewUnkgu2NuRY6qADVJZqTMdl6sWxogmLqzBQdgl7sJsVixLtQ+9hIwF9szdey9NJZxB0NwLX+Z5LxYm2pA3MMioA9oHcnl5a804wqiEbiAb3GvTssWJkkI2xlLTj9+ahkowdLb7eaxYiAVVWGkKGlzMcFixdQC5Uk9x+q3qBpcb/osWLgoVVTefNBNc4HmsWLgGkruvyQ5bfSyxYgEBlg1ULo+myxYlaGTMa/0UM8VjfkVixKHyCysUfw1ixAcGqQXO0Q0sNlixIyiMzu6r0Od1XixIEx7NAp46TM139QFx36hYsRQGxjgcV9U3qp2NFnNv87LFit0iL5kKWjO69rD8E0ocKlnNmCzebjo0fmewWLFmzTcVaDJ0WOm4Qp2AF+aV3c2bfs0cvMlMaOBkZsxjW/6QB9FixedKcn2yLk2M812lKJXarFinZzZ//9k=" alt="Watch">
+                <div class="card-body">
+                    <h3>Eiger Mercury Watch</h3>
+                    <p class="price">Rp 789.000</p>
+                    <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Jam tangan digital tahan air dengan fitur altimeter.</p>
+                    <button class="btn-detail">BELI SEKARANG</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="testimonials" id="testimoni">
+        <div class="container">
+            <h2 class="section-title">Apa Kata Mereka?</h2>
+            <div class="testi-grid">
+                
+                <div class="testi-card">
+                    <p>"Sepatu Tiger Claw-nya mantap banget! Dipakai muncak ke Semeru kaki tetap aman dan gak lecet. Grip-nya juara!"</p>
+                    <div class="user-info">
+                        <i class="fas fa-user-circle"></i>
+                        <div>
+                            <h4>Andri Pratama</h4>
+                            <small>Pendaki Gunung</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testi-card">
+                    <p>"Tas Kingfisher simpel tapi kuat. Sudah 2 tahun dipakai harian buat kerja dan touring masih awet sampai sekarang."</p>
+                    <div class="user-info">
+                        <i class="fas fa-user-circle"></i>
+                        <div>
+                            <h4>Siska Putri</h4>
+                            <small>Traveler</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testi-card">
+                    <p>"Pengiriman cepat, barang 100% original. Pelayanan adminnya juga ramah banget kalau tanya stok."</p>
+                    <div class="user-info">
+                        <i class="fas fa-user-circle"></i>
+                        <div>
+                            <h4>Budi Santoso</h4>
+                            <small>Customer Setia</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EIGER Adventure Store Clone. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

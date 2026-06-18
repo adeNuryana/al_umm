@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoleSavvy - Premium Footwear</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f9f9f9; color: #333; }
+        header { background: #1a1a1a; color: white; padding: 10px; text-align: center; }
+                /* Hero */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.pexels.com/photos/16304368/pexels-photo-16304368.jpeg');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; color: white;
+        }
+        .hero h1 { font-size: 45px; margin-bottom: 10px; }
+        .container { max-width: 1000px; margin: 20px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; padding: 20px; }
+        
+        /* Card Produk */
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; border: 1px solid #eee; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 250px; object-fit: cover; }
+        
+        .content { padding: 20px; text-align: center; }
+        .price { color: #d35400; font-weight: bold; font-size: 1.3rem; margin: 10px 0; }
+        .rating-star { color: #f1c40f; font-size: 0.9rem; }
+        
+        .btn-buy { background: #2ecc71; color: white; border: none; padding: 12px 25px; border-radius: 25px; cursor: pointer; text-decoration: none; display: inline-block; font-weight: bold; margin-top: 10px; }
+        .btn-buy:hover { background: #27ae60; }
+
+        /* Section Komen & Rating */
+        .reviews { max-width: 1000px; margin: 40px auto; padding: 20px; }
+        .reviews h2 { text-align: center; margin-bottom: 30px; }
+        .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .review-item { background: #fff; padding: 20px; border-radius: 10px; border-left: 5px solid #2ecc71; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .user-name { font-weight: bold; display: block; margin-bottom: 5px; }
+        .comment { font-style: italic; color: #555; font-size: 0.95rem; }
+
+        .contact-section { background: #eee; padding: 40px 20px; text-align: center; margin-top: 50px; }
+        
+        footer { background: #1a1a1a; color: #fff; text-align: center; padding: 30px; }
+        .group-name { color: #2ecc71; font-weight: bold; font-size: 1.4rem; margin-top: 10px; border-top: 1px solid #444; padding-top: 15px; display: inline-block; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SoleSavvy</h1>
+    <p>Koleksi Sepatu Terbaik untuk Langkah Pasti</p>
+</header>
+<section class="hero">
+        <div class="hero-content">
+            <h1>SoleSavvy</h1>
+            <p>Koleksi Sepatu Terbaik untuk Langkah Pastis</p>
+        </div>
+    </section>
+
+<!-- Produk Section -->
+<div class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="SoleSavvy Blaze">
+        <div class="content">
+            <h3>SoleSavvy Blaze Red</h3>
+            <div class="rating-star">★★★★★ (120 Terjual)</div>
+            <p class="price">Rp 850.000</p>
+            <a href="#" class="btn-buy">Pesan via WA</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77" alt="SoleSavvy Classic">
+        <div class="content">
+            <h3>SoleSavvy Classic Street</h3>
+            <div class="rating-star">★★★★☆ (85 Terjual)</div>
+            <p class="price">Rp 650.000</p>
+            <a href="#" class="btn-buy">Pesan via WA</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772" alt="SoleSavvy Runner">
+        <div class="content">
+            <h3>SoleSavvy Air Runner</h3>
+            <div class="rating-star">★★★★★ (210 Terjual)</div>
+            <p class="price">Rp 1.200.000</p>
+            <a href="#" class="btn-buy">Pesan via WA</a>
+        </div>
+    </div>
+</div>
+
+<!-- Testimonial Section -->
+<div class="reviews">
+    <h2>Apa Kata Mereka?</h2>
+    <div class="review-grid">
+        <div class="review-item">
+            <span class="user-name">Andi Wijaya</span>
+            <div class="rating-star">★★★★★</div>
+            <p class="comment">"Sepatunya enteng banget buat lari, desain Blaze Red bener-bener keren di kaki!"</p>
+        </div>
+        <div class="review-item">
+            <span class="user-name">Siti Aminah</span>
+            <div class="rating-star">★★★★★</div>
+            <p class="comment">"Pengiriman cepat dan adminnya ramah. Sepatu Classic Street-nya empuk buat dipake seharian."</p>
+        </div>
+        <div class="review-item">
+            <span class="user-name">Budi Santoso</span>
+            <div class="rating-star">★★★★☆</div>
+            <p class="comment">"Kualitas bahan premium, harga sebanding dengan kenyamanan. Mantap SoleSavvy!"</p>
+        </div>
+    </div>
+</div>
+
+<!-- Contact Section -->
+<div class="contact-section">
+    <h3>Hubungi Admin SoleSavvy</h3>
+    <p>WhatsApp: <strong>0812-3456-7890</strong> | Instagram: <strong>@solesavvy_id</strong></p>
+    <p>Lokasi: Jakarta, Indonesia</p>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 SoleSavvy Official Store</p>
+    <div class="group-name">GROUP 4</div>
+</footer>
+
+</body>
+</html>

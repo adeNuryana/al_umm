@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everglow Perfume | Luxury & Elegance</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcfbf7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background-color: rgba(255, 255, 255, 0.63);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #2c3e50;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #b89742;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            letter-spacing: 3px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .btn-shop {
+            background-color: #b89742;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-shop:hover {
+            background-color: #9c7f33;
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            position: relative;
+            color: #2c3e50;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: #b89742;
+            margin: 10px auto 0;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .product-name {
+            font-size: 20px;
+            margin: 15px 0 5px;
+            color: #2c3e50;
+        }
+
+        .product-category {
+            font-size: 14px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #b89742;
+            margin-bottom: 15px;
+        }
+
+        .btn-add-cart {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn-add-cart:hover {
+            background-color: #1a252f;
+        }
+
+        /* Reviews Section */
+        .reviews-section {
+            background-color: #f4f1ea;
+            padding: 60px 20px;
+            border-radius: 8px;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .review-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        .reviewer-name {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .rating {
+            color: #f1c40f;
+            margin-bottom: 10px;
+        }
+
+        .review-text {
+            color: #555;
+            font-style: italic;
+            font-size: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">EVERGLOW</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Koleksi</a>
+            <a href="#reviews">Ulasan</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Pancarkan Pesonamu</h1>
+        <p>Temukan aroma mewah yang tahan lama dan mendefinisikan karakter unik Anda.</p>
+        <a href="#products" class="btn-shop">Jelajahi Koleksi</a>
+    </section>
+
+    <div class="container">
+
+        <section id="products">
+            <h2 class="section-title">Koleksi Terlaris</h2>
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=500&q=80" alt="Everglow Aurora" class="product-image">
+                    <h3 class="product-name">Everglow Aurora</h3>
+                    <p class="product-category">Eau De Parfum (Unisex)</p>
+                    <p class="product-price">Rp 349.000</p>
+                    <button class="btn-add-cart">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=500&q=80" alt="Everglow Midnight" class="product-image">
+                    <h3 class="product-name">Everglow Midnight</h3>
+                    <p class="product-category">Eau De Parfum (Men)</p>
+                    <p class="product-price">Rp 369.000</p>
+                    <button class="btn-add-cart">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=500&q=80" alt="Everglow Bloom" class="product-image">
+                    <h3 class="product-name">Everglow Bloom</h3>
+                    <p class="product-category">Eau De Parfum (Women)</p>
+                    <p class="product-price">Rp 349.000</p>
+                    <button class="btn-add-cart">Tambah ke Keranjang</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews-section">
+            <h2 class="section-title">Apa Kata Mereka?</h2>
+            <div class="reviews-grid">
+                
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Amanda" class="reviewer-avatar">
+                        <div>
+                            <div class="reviewer-name">Amanda Putri</div>
+                            <small style="color: #888;">Membeli: Everglow Bloom</small>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">"Aroma Bloom manis banget tapi tetap elegan, gak bikin pusing. Dipakai kerja seharian di ruangan ber-AC wanginya masih nempel sampai pulang!"</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Rian" class="reviewer-avatar">
+                        <div>
+                            <div class="reviewer-name">Rian Perkasa</div>
+                            <small style="color: #888;">Membeli: Everglow Midnight</small>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">"Suka banget sama yang Midnight. Wanginya maskulin, ada sentuhan woody dan warm spicy. Pas banget buat dipakai acara formal atau malam hari."</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Siti" class="reviewer-avatar">
+                        <div>
+                            <div class="reviewer-name">Siti Rahma</div>
+                            <small style="color: #888;">Membeli: Everglow Aurora</small>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★☆</div>
+                    <p class="review-text">"Karakter Aurora ini unik, segar di awal lalu jadi soft di akhir. Cocok buat daily dan unisex, suami saya juga sering ikut pakai. Pengiriman cepat!"</p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Everglow Perfume. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

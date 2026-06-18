@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sport Energy Store</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#222;
+    }
+
+    header{
+      background:linear-gradient(90deg,#0f172a,#2563eb);
+      color:white;
+      padding:30px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+    }
+
+    .team{
+      margin-top:15px;
+      font-size:20px;
+      color:#38bdf8;
+      font-weight:bold;
+    }
+
+    nav{
+      background:#111827;
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      padding:15px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    .hero{
+      height: 850px;
+      background:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1400&auto=format&fit=crop') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.6);
+      padding:40px;
+      border-radius:20px;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .hero button{
+      padding:15px 30px;
+      border:none;
+      background:#38bdf8;
+      color:white;
+      border-radius:10px;
+      cursor:pointer;
+      font-size:18px;
+    }
+
+    .products{
+      padding:60px 20px;
+    }
+
+    .products h2{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:40px;
+      color:#1e3a8a;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-body{
+      padding:20px;
+    }
+
+    .card-body h3{
+      margin-bottom:10px;
+    }
+
+    .price{
+      color:#2563eb;
+      font-size:20px;
+      font-weight:bold;
+      margin-bottom:15px;
+    }
+
+    .card-body button{
+      width:100%;
+      padding:12px;
+      background:#1e40af;
+      border:none;
+      color:white;
+      border-radius:10px;
+      cursor:pointer;
+    }
+
+    .video-concept{
+      background:#0f172a;
+      color:white;
+      padding:60px 20px;
+    }
+
+    .video-concept h2{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:40px;
+    }
+
+    .video-box{
+      max-width:900px;
+      margin:auto;
+      background:#1e293b;
+      padding:35px;
+      border-radius:20px;
+      line-height:1.8;
+    }
+     .reviews-section {
+            background-color: #f4f1ea;
+            padding: 60px 20px;
+            border-radius: 8px;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .review-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        .reviewer-name {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .rating {
+            color: #f1c40f;
+            margin-bottom: 10px;
+        }
+
+        .review-text {
+            color: #555;
+            font-style: italic;
+            font-size: 15px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            position: relative;
+            color: #2c3e50;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: #b89742;
+            margin: 10px auto 0;
+        }
+
+
+    footer{
+      background:#111827;
+      color:white;
+      text-align:center;
+      padding:25px;
+      font-size:18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>SPORT ENERGY STORE</h1>
+    <p>Toko E-Commerce Alat Olahraga Modern</p>
+
+    <!-- <div class="team">
+      Created By :
+      M Febriansyah • Nizar • Khoirul • Razan • Rafael
+    </div> -->
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Promo</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Push Your Limit</h2>
+      <p>Peralatan olahraga premium untuk performa terbaik.</p>
+      <br>
+      <button>Belanja Sekarang</button>
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>Produk Terbaik</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Sepatu Running</h3>
+          <div class="price">Rp 950.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Dumbbell Fitness</h3>
+          <div class="price">Rp 500.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Raket Badminton</h3>
+          <div class="price">Rp 450.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Bola Basket</h3>
+          <div class="price">Rp 350.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <section id="reviews" class="reviews-section">
+            <h2 class="section-title">Apa Kata Mereka?</h2>
+            <div class="reviews-grid">
+                
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Amanda" class="reviewer-avatar">
+                        <div>
+                            <div class="reviewer-name">Amanda Putri</div>
+                            <small style="color: #888;">Membeli: Everglow Bloom</small>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">"Aroma Bloom manis banget tapi tetap elegan, gak bikin pusing. Dipakai kerja seharian di ruangan ber-AC wanginya masih nempel sampai pulang!"</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Rian" class="reviewer-avatar">
+                        <div>
+                            <div class="reviewer-name">Rian Perkasa</div>
+                            <small style="color: #888;">Membeli: Everglow Midnight</small>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★★</div>
+                    <p class="review-text">"Suka banget sama yang Midnight. Wanginya maskulin, ada sentuhan woody dan warm spicy. Pas banget buat dipakai acara formal atau malam hari."</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Siti" class="reviewer-avatar">
+                        <div>
+                            <div class="reviewer-name">Siti Rahma</div>
+                            <small style="color: #888;">Membeli: Everglow Aurora</small>
+                        </div>
+                    </div>
+                    <div class="rating">★★★★☆</div>
+                    <p class="review-text">"Karakter Aurora ini unik, segar di awal lalu jadi soft di akhir. Cocok buat daily dan unisex, suami saya juga sering ikut pakai. Pengiriman cepat!"</p>
+                </div>
+
+            </div>
+        </section>
+
+
+  <footer>
+    © 2026 SPORT ENERGY STORE <br>
+    Design By :
+    M Febriansyah • Nizar • Khoirul • Razan • Rafael
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll("button");
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        alert("Produk berhasil ditambahkan ke keranjang!");
+      });
+    });
+
+    // Audio otomatis sederhana
+    const audio = new Audio(
+      "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    );
+
+    audio.volume = 0.2;
+
+    window.addEventListener("click", () => {
+      audio.play();
+    }, { once:true });
+  </script>
+
+</body>
+</html>

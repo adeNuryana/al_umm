@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cinematic Sport Hero Button</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* cinematic smoke glow */
+body::before{
+    content:'';
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#ff5e00 0%,transparent 70%);
+    filter:blur(90px);
+    animation:pulse 5s infinite alternate;
+}
+
+@keyframes pulse{
+    from{
+        transform:scale(1);
+        opacity:.6;
+    }
+    to{
+        transform:scale(1.3);
+        opacity:1;
+    }
+}
+
+.hero{
+    position:relative;
+    text-align:center;
+    z-index:2;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:78px;
+    text-transform:uppercase;
+    font-weight:900;
+    letter-spacing:5px;
+    margin-bottom:20px;
+    line-height:1.1;
+
+    background:linear-gradient(to right,#ffffff,#ff8c00);
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 20px rgba(255,140,0,.4),
+    0 10px 30px rgba(0,0,0,.6);
+
+    animation:titleFade 2s ease;
+}
+
+@keyframes titleFade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero p{
+    font-size:20px;
+    color:#ddd;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:45px;
+    line-height:1.7;
+
+    animation:fadeUp 2.5s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* cinematic button */
+.hero-btn{
+    position:relative;
+    display:inline-block;
+    padding:20px 55px;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    text-decoration:none;
+    color:white;
+
+    border-radius:80px;
+
+    background:
+    linear-gradient(135deg,#ff3c00,#ffae00);
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 35px rgba(255,94,0,.45),
+    0 0 25px rgba(255,140,0,.25);
+
+    transition:all .4s ease;
+}
+
+/* cinematic light sweep */
+.hero-btn::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:80%;
+    height:100%;
+
+    background:
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.75),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+    transition:.7s;
+}
+
+.hero-btn:hover::before{
+    left:140%;
+}
+
+.hero-btn:hover{
+    transform:translateY(-8px) scale(1.05);
+
+    box-shadow:
+    0 15px 45px rgba(255,120,0,.75),
+    0 0 40px rgba(255,160,0,.6);
+}
+
+.hero-btn:active{
+    transform:scale(.96);
+}
+
+/* cinematic particles */
+.particle{
+    position:absolute;
+    width:5px;
+    height:5px;
+    background:white;
+    border-radius:50%;
+    opacity:.5;
+    animation:float 10s linear infinite;
+}
+
+/* @keyframes float{
+    from{
+        transform:translateY(100vh) scale(0);
+    }
+    to{
+        transform:translateY(-100vh) scale(1.5);
+    }
+} */
+
+</style>
+</head>
+
+<body>
+
+<!-- particles
+<div class="particle" style="left:10%; animation-delay:0s;"></div>
+<div class="particle" style="left:25%; animation-delay:2s;"></div>
+<div class="particle" style="left:40%; animation-delay:4s;"></div>
+<div class="particle" style="left:60%; animation-delay:1s;"></div>
+<div class="particle" style="left:75%; animation-delay:3s;"></div>
+<div class="particle" style="left:90%; animation-delay:5s;"></div>
+
+<div class="hero">
+
+    <h1>Train Like A Champion</h1>
+
+    <p>
+        Rasakan pengalaman olahraga cinematic modern dengan energi,
+        semangat, dan visual premium yang powerful.
+    </p>
+
+    <a href="#" class="hero-btn">
+        Start Training
+    </a>
+
+</div> -->
+
+
+  <header>
+    <h1>SPORT ENERGY STORE</h1>
+    <p>Toko E-Commerce Alat Olahraga Modern</p>
+
+    <div class="team">
+      Created By :
+      M Febriansyah • Nizar • Khoirul • Razan • Rafael
+    </div>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Promo</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Push Your Limit</h2>
+      <p>Peralatan olahraga premium untuk performa terbaik.</p>
+      <br>
+      <button>Belanja Sekarang</button>
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>Produk Terbaik</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Sepatu Running</h3>
+          <div class="price">Rp 950.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Dumbbell Fitness</h3>
+          <div class="price">Rp 500.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>sepeda gunung</h3>
+          <div class="price">Rp 450.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="'https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Bola Basket</h3>
+          <div class="price">Rp 350.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+ 
+
+  <footer>
+    © 2026 SPORT ENERGY STORE <br>
+    Design By :
+    M Febriansyah • Nizar • Khoirul • Razan • Rafael
+  </footer>
+
+  <script>
+    const but = document.querySelectorAll("button");
+
+    but.forEach(button => {
+      button.addEventListener("click", () => {
+        alert("Produk berhasil ditambahkan ke keranjang!");
+      });
+    });
+
+    // Audio otomatis sederhana
+    const audio = new Audio(
+      "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    );
+
+    audio.volume = 0.2;
+
+    window.addEventListener("click", () => {
+      audio.play();
+    }, { once:true });
+  </script>
+
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cinematic Sport Hero Button</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* cinematic smoke glow */
+body::before{
+    content:'';
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#ff5e00 0%,transparent 70%);
+    filter:blur(90px);
+    animation:pulse 5s infinite alternate;
+}
+
+@keyframes pulse{
+    from{
+        transform:scale(1);
+        opacity:.6;
+    }
+    to{
+        transform:scale(1.3);
+        opacity:1;
+    }
+}
+
+.hero{
+    position:relative;
+    text-align:center;
+    z-index:2;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:78px;
+    text-transform:uppercase;
+    font-weight:900;
+    letter-spacing:5px;
+    margin-bottom:20px;
+    line-height:1.1;
+
+    background:linear-gradient(to right,#ffffff,#ff8c00);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+    0 0 20px rgba(255,140,0,.4),
+    0 10px 30px rgba(0,0,0,.6);
+
+    animation:titleFade 2s ease;
+}
+
+@keyframes titleFade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero p{
+    font-size:20px;
+    color:#ddd;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:45px;
+    line-height:1.7;
+
+    animation:fadeUp 2.5s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* cinematic button */
+.hero-btn{
+    position:relative;
+    display:inline-block;
+    padding:20px 55px;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    text-decoration:none;
+    color:white;
+
+    border-radius:80px;
+
+    background:
+    linear-gradient(135deg,#ff3c00,#ffae00);
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 35px rgba(255,94,0,.45),
+    0 0 25px rgba(255,140,0,.25);
+
+    transition:all .4s ease;
+}
+
+/* cinematic light sweep */
+.hero-btn::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:80%;
+    height:100%;
+
+    background:
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.75),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+    transition:.7s;
+}
+
+.hero-btn:hover::before{
+    left:140%;
+}
+
+.hero-btn:hover{
+    transform:translateY(-8px) scale(1.05);
+
+    box-shadow:
+    0 15px 45px rgba(255,120,0,.75),
+    0 0 40px rgba(255,160,0,.6);
+}
+
+.hero-btn:active{
+    transform:scale(.96);
+}
+
+/* cinematic particles */
+.particle{
+    position:absolute;
+    width:5px;
+    height:5px;
+    background:white;
+    border-radius:50%;
+    opacity:.5;
+    animation:float 10s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh) scale(0);
+    }
+    to{
+        transform:translateY(-100vh) scale(1.5);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- particles -->
+<div class="particle" style="left:10%; animation-delay:0s;"></div>
+<div class="particle" style="left:25%; animation-delay:2s;"></div>
+<div class="particle" style="left:40%; animation-delay:4s;"></div>
+<div class="particle" style="left:60%; animation-delay:1s;"></div>
+<div class="particle" style="left:75%; animation-delay:3s;"></div>
+<div class="particle" style="left:90%; animation-delay:5s;"></div>
+
+<div class="hero">
+
+    <h1>Train Like A Champion</h1>
+
+    <p>
+        Rasakan pengalaman olahraga cinematic modern dengan energi,
+        semangat, dan visual premium yang powerful.
+    </p>
+
+    <a href="#" class="hero-btn">
+        Start Training
+    </a>
+
+</div>
+
+</body>
+</html>
+  <header>
+    <h1>SPORT ENERGY STORE</h1>
+    <p>Toko E-Commerce Alat Olahraga Modern</p>
+
+    <div class="team">
+      Created By :
+      M Febriansyah • Nizar • Khoirul • Razan • Rafael
+    </div>
+  </header> -->
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Promo</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Push Your Limit</h2>
+      <p>Peralatan olahraga premium untuk performa terbaik.</p>
+      <br>
+      <button>Belanja Sekarang</button>
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>Produk Terbaik</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Sepatu Running</h3>
+          <div class="price">Rp 950.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Dumbbell Fitness</h3>
+          <div class="price">Rp 500.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>sepeda gunung</h3>
+          <div class="price">Rp 450.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="'https://images.unsplash.com/photo-1547347298-4074fc3086f0?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-body">
+          <h3>Bola Basket</h3>
+          <div class="price">Rp 350.000</div>
+          <button>Beli Sekarang</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="video-concept">
+
+    <h2>Konsep Video Promosi</h2>
+
+    <div class="video-box">
+
+      <h3>🎬 Judul Video</h3>
+      <p>
+        “SPORT ENERGY — Never Stop Moving”
+      </p>
+
+      <br>
+
+      <h3>🎥 Visual Video</h3>
+      <p>
+        • Opening atlet berlari dengan slow motion.<br>
+        • Close-up alat olahraga dengan efek neon biru.<br>
+        • Transisi cepat saat gym dan basket.<br>
+        • Efek cinematic glow dan motion blur.<br>
+        • Tampilan website e-commerce modern.<br>
+        • Ending logo SPORT ENERGY STORE.
+      </p>
+
+      <br>
+
+      <h3>🎵 Audio & Musik</h3>
+      <p>
+        • Musik EDM energetic sport.<br>
+        • Sound effect swoosh dan bass drop.<br>
+        • Beat cepat saat produk muncul.<br>
+        • Voice Over:<br><br>
+
+        “Sport Energy Store,
+        perlengkapan olahraga terbaik
+        untuk semangat tanpa batas.”
+      </p>
+
+      <br>
+
+      <h3>🎨 Konsep Warna</h3>
+      <p>
+        • Hitam premium<br>
+        • Biru neon futuristic<br>
+        • Putih clean modern
+      </p>
+
+      <br>
+
+      <h3>👥 Tim Creator</h3>
+      <p>
+        M Febriansyah<br>
+        Nizar<br>
+        Khoirul<br>
+        Razan<br>
+        Rafael
+      </p>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 SPORT ENERGY STORE <br>
+    Design By :
+    M Febriansyah • Nizar • Khoirul • Razan • Rafael
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll("button");
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        alert("Produk berhasil ditambahkan ke keranjang!");
+      });
+    });
+
+    // Audio otomatis sederhana
+    const audio = new Audio(
+      "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+    );
+
+    audio.volume = 0.2;
+
+    window.addEventListener("click", () => {
+      audio.play();
+    }, { once:true });
+  </script>
+
+</body>
+</html>
+```
